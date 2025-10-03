@@ -20,7 +20,11 @@ setInterval(function () {
 
     let format = hour >= 12 ? "PM" : "AM"
 
-    if (hour > 12) {
+    if (hour == 0) {
+        hour = 12
+
+    } else {
+        (hour > 12)
         hour = hour - 12
 
     }
