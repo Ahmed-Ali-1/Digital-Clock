@@ -106,3 +106,94 @@ body {
     gap: 20px;
     align-items: center;
 }
+
+.dot {
+    color: #8d9291;
+    font-size: 120px;
+}
+
+@media (max-width: 776px) {
+
+    #hour {
+        font-size: 80px;
+    }
+
+    #minute {
+        font-size: 80px;
+    }
+
+    #second {
+        font-size: 20px;
+    }
+
+    #format {
+        font-size: 18px;
+    }
+
+    .dot {
+        font-size: 80px;
+    }
+
+}
+
+@media (max-width: 556px) {
+    #hour {
+        font-size: 60px;
+    }
+
+    #minute {
+        font-size: 60px;
+    }
+
+    #second {
+        font-size: 16x;
+    }
+
+    #format {
+        font-size: 16px;
+    }
+
+    .dot {
+        font-size: 60px;
+    }
+
+    .small {
+        gap: 10px;
+    }
+
+    .clock {
+        padding: 10px 40px;
+    }
+
+}
+
+@media (max-width: 440px) {
+    #hour {
+        font-size: 50px;
+    }
+
+    #minute {
+        font-size: 50px;
+    }
+
+    #second {
+        font-size: 10x;
+    }
+
+    #format {
+        font-size: 12px;
+    }
+
+    .dot {
+        font-size: 40px;
+    }
+
+    .small {
+        gap: 6px;
+    }
+
+    .clock {
+        padding: 10px 30px;
+    }
+
+}
