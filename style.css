@@ -143,6 +143,7 @@ body {
 
     #minute {
         font-size: 60px;
+        margin-right: 16px;
     }
 
     #second {
@@ -169,11 +170,12 @@ body {
 
 @media (max-width: 440px) {
     #hour {
-        font-size: 50px;
+        font-size: 54px;
     }
 
     #minute {
-        font-size: 50px;
+        font-size: 54px;
+        margin-right: 10px;
     }
 
     #second {
@@ -181,19 +183,19 @@ body {
     }
 
     #format {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .dot {
-        font-size: 40px;
+        font-size: 54px;
     }
 
     .small {
-        gap: 6px;
+        gap: 4px;
     }
 
     .clock {
-        padding: 10px 30px;
+        padding: 20px 30px;
     }
 
 }
